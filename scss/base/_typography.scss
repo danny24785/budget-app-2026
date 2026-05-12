@@ -1,0 +1,14 @@
+@use '../abstracts/variables' as *;
+
+body {
+    font-family: $font-stack;
+    color: $color-text;
+    background: $color-bg;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+    line-height: 1.2;
+}

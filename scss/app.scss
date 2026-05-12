@@ -1,0 +1,54 @@
+@use 'abstracts/variables' as *;
+@use 'abstracts/mixins' as *;
+@use 'base/reset';
+@use 'base/typography';
+
+// Skeleton-page styling (alleen voor fase 0 verificatie).
+.skeleton {
+    padding: $space-4;
+}
+
+.skeleton__main {
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.skeleton__title {
+    font-size: 1.75rem;
+    margin-bottom: $space-3;
+}
+
+.skeleton__intro {
+    margin-bottom: $space-4;
+    color: $color-muted;
+}
+
+.skeleton__checks {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: $space-2 $space-4;
+
+    dt {
+        font-weight: 600;
+    }
+
+    dd {
+        margin: 0;
+    }
+
+    code {
+        background: rgba(0, 0, 0, 0.06);
+        padding: 0 $space-1;
+        border-radius: 3px;
+    }
+}
+
+.skeleton__status--ok {
+    color: $color-success;
+    font-weight: 600;
+}
+
+.skeleton__status--fail {
+    color: $color-danger;
+    font-weight: 600;
+}

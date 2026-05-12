@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(code *)",
+      "Bash(open *)",
+      "Bash(md5 /Users/d.halbesma/Projects/budget-app-2026/PLAN.md)"
+    ]
+  }
+}
